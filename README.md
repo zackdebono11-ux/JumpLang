@@ -12,3 +12,24 @@ This language is still in the works, so this is an early release. Bevy will be r
 
 **Next release features expected:**
 Algebraic equation solving and exe file
+
+```Nexus
+graph sin(x)
+say("drew graph!")
+say("making it as 3d...")
+
+say "=============================="
+say "      NEXUS 3D"
+say "=============================="
+
+language python {
+    launch_3d_graph(
+        z= sin(x)
+    )
+}
+```
+![Static Badge](https://img.shields.io/badge/Nexus-Made_with_vs_code-%3Cred%3E)
+![Static Badge](https://img.shields.io/badge/Programming_made_easy-green)
+
+
+
