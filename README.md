@@ -1,4 +1,4 @@
-_**Nexus**_
+_**JumpLang**_
 
 Nexus is a programming language made for everyone
 From easy to advvanced, this language will be useful for anyone
@@ -13,13 +13,13 @@ This language is still in the works, so this is an early release. Bevy will be r
 **Next release features expected:**
 Algebraic equation solving and exe file
 
-```Nexus
+```Jump
 graph sin(x)
 say("drew graph!")
 say("making it as 3d...")
 
 say "=============================="
-say "      NEXUS 3D"
+say "      JumpLang 3D"
 say "=============================="
 
 language python {
@@ -28,7 +28,7 @@ language python {
     )
 }
 ```
-![Static Badge](https://img.shields.io/badge/Nexus-Made_with_vs_code-%3Cred%3E)
+![Static Badge](https://img.shields.io/badge/JumpLang-Made_with_vs_code-%3Cred%3E)
 ![Static Badge](https://img.shields.io/badge/Programming_made_easy-green)
 
 ## Quality
@@ -36,7 +36,7 @@ language python {
 
 | Language | Execution Speed | Syntax Simplicity | Lines of Code | Use Case |
 | :--- | :--- | :--- | :--- | :--- |
-| NEXUS  | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐⭐ | Very Low | Speed coding / Machine automation / Scripting / Data / app launching / Mouse movement |
+| JumpLang  | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐⭐ | Very Low | Speed coding / Machine automation / Scripting / Data / app launching / Mouse movement |
 | **Python 3** | ⭐ | ⭐⭐⭐⭐ | Low | Data / AI / Scripting |
 | **C++** | ⭐⭐⭐⭐ | ⭐ | Very High | Engines / Systems |
 | **Rust** | ⭐⭐⭐⭐ | ⭐⭐⭐ | High | Safety / Systems |
@@ -46,6 +46,8 @@ language python {
 ## Install VSIX
 VSIX is not added yet, but it will soon be
 ## How to execute
-run nexus Path\To\Script.nex
+run meep Path\To\Script.nex
+ 
+ 
 
-
+ 
