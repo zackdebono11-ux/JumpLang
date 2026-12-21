@@ -1,4 +1,4 @@
-_**JumpLang**_
+## JumpLang
 
 Nexus is a programming language made for everyone
 From easy to advvanced, this language will be useful for anyone
@@ -48,6 +48,76 @@ VSIX is not added yet, but it will soon be
 ## How to execute
 run meep Path\To\Script.nex
  
- 
+## NEW FEATURES!!!!
+Added virtual robot support
+```Jump
+language lua {
+    -- Create the virtual robot
+    robot = new("MiniTank")
+    robot:set_obstacle_distance(100)
+
+     distance = robot:ultrasonic_sensor()
+     print("Obstacle distance:", distance, "cm")
+
+     if distance < 20 then
+        print("Obstacle detected!")
+       robot:stop()
+      else
+    print("Path is clear!")
+    end
+
+    -- Mini Tank chassis
+    local body = Instance.new("Part")
+    body.Name = "TankBody"
+    body.Size = Vector3.new(3.2, 1.2, 4.8)
+    body.Position = Vector3.new(0, 2, 0)
+    body.Color = Color3.new(0.2, 0.2, 0.2)
+    body.Parent = workspace
+
+    -- Left track
+    local leftTrack = Instance.new("Part")
+    leftTrack.Name = "LeftTrack"
+    leftTrack.Size = Vector3.new(1.2, 1.4, 6)
+    leftTrack.Position = Vector3.new(-2.2, 1.5, 0)
+    leftTrack.Color = Color3.new(0.1, 0.1, 0.1)
+    leftTrack.Parent = workspace
+
+    -- Right track
+    local rightTrack = Instance.new("Part")
+    rightTrack.Name = "RightTrack"
+    rightTrack.Size = Vector3.new(1.2, 1.4, 6)
+    rightTrack.Position = Vector3.new(2.2, 1.5, 0)
+    rightTrack.Color = Color3.new(0.1, 0.1, 0.1)
+    rightTrack.Parent = workspace
+
+    -- Top control board
+    local board = Instance.new("Part")
+    board.Name = "ControlBoard"
+    board.Size = Vector3.new(2.5, 0.3, 3)
+    board.Position = Vector3.new(0, 2.8, 0)
+    board.Color = Color3.new(0, 0.5, 0.2)
+    board.Parent = workspace
+
+    -- Front sensor mount
+    local sensor = Instance.new("Part")
+    sensor.Name = "UltrasonicSensor"
+    sensor.Size = Vector3.new(1.2, 0.5, 0.4)
+    sensor.Position = Vector3.new(0, 2.2, 2.5)
+    sensor.Color = Color3.new(0.1, 0.4, 1)
+    sensor.Parent = workspace
+
+    -- Movement only when the path is clear
+    if distance >= 20 then
+       robot:forward(100, 4.5)
+       robot:turn_left(70, 2)
+       robot:stop()
+    end
+
+    print("Parts attached to robot:", robot.part_count())
+
+    -- Generate Arduino-style C++
+    robot.generate_cpp("MiniTank")
+}
+```
 
  
