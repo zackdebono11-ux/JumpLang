@@ -120,4 +120,18 @@ language lua {
 }
 ```
 
+ **Tip:** Contribute to this project to make it stronger!
+ 
+ ```mermaid
+ flowchart TD
+     A[App/software] -->B{Programming language}
+     B -->|JumpLang| C[Do something good and not waste time]
+     B -->|Other language| D[Get confused with unusual syntax and indentation]
+ ```
+ ```mermaid
+pie title Speed
+    "jUMPlANG" : 8
+    "Python" : 7
+    "C" : 5
+```
  
