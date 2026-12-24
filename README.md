@@ -152,16 +152,16 @@ flowchart TD
 ```
 
 <!-- Live Star Tracker -->
-![GitHub Stars](https://img.shields.io)
+![GitHub Stars](https://shields.io)
 
 <!-- Live Download Tracker -->
-![GitHub Downloads](https://img.shields.io)
+![GitHub Downloads](https://shields.io)
 
 <!-- Live Repo Views Tracker -->
 ![Repo Views](https://gitviews.com/JumpLang/JumpLang.svg)
 
 <!-- Live Profile Views Tracker -->
-![Profile Views](https://komarev.com/ghpvc/?user=zackdebono11-ux)
+![Profile Views](https://komarev.com)
 
 
 
