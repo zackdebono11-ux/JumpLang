@@ -125,8 +125,8 @@ language lua {
  ```mermaid
  flowchart TD
      A[App/software] -->B{Language}
-     B -->|JumpLang| C[Do something good and not waste time]
-     B -->|Other language| D[Get confused with unusual syntax and indentation]
+     B -->|JumpLang| C[Good]
+     B -->|Other language| D[Confusing]
  ```
  ```mermaid
 pie title Speed
