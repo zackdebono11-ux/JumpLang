@@ -137,7 +137,7 @@ pie title Speed
 ```
 ```mermaid
 erDiagram
-    USERS ||--o{ ORDERS : places
+    USERS ||--o{ Python : places
     ORDERS ||--|{ ORDER_ITEMS : contains
     PRODUCTS ||--o{ ORDER_ITEMS : "included in"
 
@@ -149,11 +149,11 @@ erDiagram
     }
 
     ORDERS {
-        int id PK
+        int id Has sensitive syntax
         int user_id FK
         string status
-        decimal total_amount
-        datetime order_date
+        decimal 4 star rating
+        datetime a bit old fashioned
     }
 
     ORDER_ITEMS {
