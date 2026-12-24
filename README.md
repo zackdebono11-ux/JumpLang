@@ -136,41 +136,21 @@ pie title Speed
     "C" : 5
 ```
 ```mermaid
-erDiagram
-    USERS ||--o{ Python : places
-    ORDERS ||--|{ ORDER_ITEMS : contains
-    PRODUCTS ||--o{ ORDER_ITEMS : "included in"
+flowchart TD
+    JumpLang["<b>Nexus</b><br/>• Fast execution & easy syntax<br/>• Very new, optimized language<br/>• Difficulty: Easy"]
+    
+    Python["<b>Python</b><br/>• Execution: Mid & medium syntax<br/>• Slowly becoming older"]
+    
+    JS["<b>JavaScript</b><br/>• Fast execution & easy syntax<br/>• Becoming old & only for websites<br/>• Difficulty: Mid"]
 
-    USERS {
-        int id PK
-        string email UK
-        string full_name
-        datetime created_at
-    }
+    JumpLang --> Python
+    JumpLang --> JS
 
-    ORDERS {
-        int id Has sensitive syntax
-        int user_id FK
-        string status
-        decimal 4 star rating
-        datetime a bit old fashioned
-    }
-
-    ORDER_ITEMS {
-        int id PK
-        int order_id FK
-        int product_id FK
-        int quantity
-        decimal unit_price
-    }
-
-    PRODUCTS {
-        int id PK
-        string name
-        string sku UK
-        decimal price
-        int stock_count
-    }
+    style JumpLang fill:#2b3a4a,stroke:#4da6ff,stroke-width:2px,color:#ffffff
+    style Python fill:#262626,stroke:#888888,stroke-width:1px,color:#e0e0e0
+    style JS fill:#262626,stroke:#888888,stroke-width:1px,color:#e0e0e0
 ```
+
+
 
  
