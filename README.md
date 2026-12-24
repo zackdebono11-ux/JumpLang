@@ -158,7 +158,7 @@ flowchart TD
 ![GitHub Downloads](https://shields.io)
 
 <!-- Live Repo Views Tracker -->
-![Repo Views](https://gitviews.com/JumpLang/JumpLang.svg)
+![Repo Views](https://gitviews.com)
 
 <!-- Live Profile Views Tracker -->
 ![Profile Views](https://komarev.com)
