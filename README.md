@@ -1,3 +1,4 @@
+
 ## JumpLang
 
 Nexus is a programming language made for everyone
@@ -134,4 +135,42 @@ pie title Speed
     "Python" : 7
     "C" : 5
 ```
+```mermaid
+erDiagram
+    USERS ||--o{ ORDERS : places
+    ORDERS ||--|{ ORDER_ITEMS : contains
+    PRODUCTS ||--o{ ORDER_ITEMS : "included in"
+
+    USERS {
+        int id PK
+        string email UK
+        string full_name
+        datetime created_at
+    }
+
+    ORDERS {
+        int id PK
+        int user_id FK
+        string status
+        decimal total_amount
+        datetime order_date
+    }
+
+    ORDER_ITEMS {
+        int id PK
+        int order_id FK
+        int product_id FK
+        int quantity
+        decimal unit_price
+    }
+
+    PRODUCTS {
+        int id PK
+        string name
+        string sku UK
+        decimal price
+        int stock_count
+    }
+```
+
  
