@@ -162,6 +162,20 @@ flowchart TD
 
 <!-- Live Profile Views Tracker -->
 ![Profile Views](https://komarev.com/ghpvc/?username=zackdebono11-ux)
+<details>
+<summary><b> Click to view the new hmmm support </b></summary>
+
+```hmmm
+language hmmm {
+    0 setn r1, 42
+    2 write r1
+    3 halt
+
+}
+```
+
+</details>
+
 
 
 
