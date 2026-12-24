@@ -137,14 +137,14 @@ pie title Speed
 ```
 ```mermaid
 flowchart TD
-    JumpLang["<b>Nexus</b><br/>• Fast execution & easy syntax<br/>• Very new, optimized language<br/>• Difficulty: Easy"]
+    Nexus["<b>JumpLang</b><br/>• Fast execution & easy syntax<br/>• Very new, optimized language<br/>• Difficulty: Easy"]
     
     Python["<b>Python</b><br/>• Execution: Mid & medium syntax<br/>• Slowly becoming older"]
     
     JS["<b>JavaScript</b><br/>• Fast execution & easy syntax<br/>• Becoming old & only for websites<br/>• Difficulty: Mid"]
 
-    JumpLang --> Python
-    JumpLang --> JS
+    Nexus --> Python
+    Nexus --> JS
 
     style JumpLang fill:#2b3a4a,stroke:#4da6ff,stroke-width:2px,color:#ffffff
     style Python fill:#262626,stroke:#888888,stroke-width:1px,color:#e0e0e0
