@@ -152,16 +152,16 @@ flowchart TD
 ```
 
 <!-- Live Star Tracker -->
-![GitHub Stars](https://shields.io)
+![GitHub Stars](https://shields.io/github/stars/zackdebono11-ux/JumpLang)
 
 <!-- Live Download Tracker -->
-![GitHub Downloads](https://shields.io)
+![GitHub Downloads](https://shields.io/github/downloads/zackdebono11-ux/JumpLang/total)
 
 <!-- Live Repo Views Tracker -->
-![Repo Views](https://gitviews.com)
+![Repo Views](https://gitviews.com/repo/zackdebono11-ux/JumpLang.svg)
 
 <!-- Live Profile Views Tracker -->
-![Profile Views](https://komarev.com)
+![Profile Views](https://komarev.com/ghpvc/?username=zackdebono11-ux)
 
 
 
