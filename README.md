@@ -178,5 +178,6 @@ language hmmm {
 
 
 
-
- 
+## Note:
+This program automatically installs Julia and Python 3.14.7
+Thanks developers of Julia and Python, because without those languages, my programming language will definetly not work
