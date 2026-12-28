@@ -183,3 +183,6 @@ Please contribute to this project, or else fork it.
 ## Note:
 This program automatically installs Julia and Python 3.14.7
 Thanks developers of Julia and Python, because without those languages, my programming language will definetly not work
+
+# LOOKING FOR MAC, LINUX OR CHROMEOS USERS
+I am a windows user, so once you run Meep contribute, build the dmg / .pkg for mac, and .elf for Linux and .deb for ChromeOS
