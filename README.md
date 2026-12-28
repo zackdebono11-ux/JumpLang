@@ -1,5 +1,5 @@
 
-## JumpLang
+# JumpLang
 
 Nexus is a programming language made for everyone
 From easy to advvanced, this language will be useful for anyone
@@ -176,6 +176,8 @@ language hmmm {
 
 </details>
 
+## Looking for contributors to help
+Please contribute to this project, or else fork it.
 
 
 ## Note:
